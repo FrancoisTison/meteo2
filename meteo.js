@@ -12,7 +12,6 @@ Liste des icons
 https://openweathermap.org/img/wn/
 */
 
-
 const apiKey = "8516f37a87458204c6ff2f165599fe6e"; // Compléter avec votre clé apiKey
 //const city = "Paris"; // Vous pouvez changer la ville ici
 let city = "Saint-Quentin"; // Vous pouvez changer la ville ici
