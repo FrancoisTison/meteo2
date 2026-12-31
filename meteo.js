@@ -38,7 +38,7 @@ async function chargerDonnees() {
         
     } catch (error) {
         console.error("Erreur météo:", error);
-        document.getElementById("city").innerText = "Inconnue";
+        document.getElementById("city").value = "Inconnue";
     }
 }
 
